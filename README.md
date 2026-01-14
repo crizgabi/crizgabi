@@ -10,6 +10,15 @@ I value clean code, practical solutions, and systems that are easy to understand
 
 ---
 
+## My favorite tools
+
+[![Top Langs](
+https://github-readme-stats-psi-ivory-77.vercel.app/api/top-langs/?username=crizgabi&layout=compact
+)](https://github.com/crizgabi/github-readme-stats)
+
+
+---
+
 ## Programming & Markup Languages
 
 <p>
@@ -45,13 +54,8 @@ I value clean code, practical solutions, and systems that are easy to understand
 
 ---
 
-## What I’ve been working on
+## My stats
 
-- 📱 Progressive Web App (PWA) for technical assistance  
-- 🧾 Service order and workflow management  
-- 📷 Image upload and storage (Cloudflare R2)  
-- 📄 PDF generation for service reports  
-- 🔄 Integration with an existing ERP system  
-- 🔐 Company-based authentication  
-
----
+![GitHub Stats](
+https://github-readme-stats-psi-ivory-77.vercel.app/api?username=crizgabi&show_icons=true
+)
